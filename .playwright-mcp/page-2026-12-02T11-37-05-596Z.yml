@@ -1,0 +1,18 @@
+- generic [ref=e2]:
+  - heading "Currency Converter" [level=2] [ref=e3]
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Enter Amount
+      - spinbutton "Enter amount" [ref=e7]: "100"
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - paragraph [ref=e10]: From
+        - combobox [ref=e13] [cursor=pointer]:
+          - option "USD" [selected]
+      - img "Exchange currencies" [ref=e14]
+      - generic [ref=e16]:
+        - paragraph [ref=e17]: To
+        - combobox [ref=e20] [cursor=pointer]:
+          - option "INR" [selected]
+    - generic [ref=e21]: 1 USD = 93.08 INR
+    - button "Get Exchange Rate" [ref=e22] [cursor=pointer]

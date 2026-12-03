@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+}
+.title-label{
+    display: flex;
+    justify-content: center;
+    color:rgb(0, 19, 63);
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f9f6f8, #ea2bca, #43a3e8);
+}
+.container {
+    background: linear-gradient(135deg, #f17dca, #f34ad7, #6ca2ed);
+    margin: 100px;
+    padding: 30px;
+    border-radius: 20px;
+    height: 400px;
+    width: 300px;
+    box-shadow: 0 12px 30px rgba(1, 0, 0, 0.156);
+}
+.form {
+    margin: 2rem 0 2rem 0;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+}
+.amount {
+    margin: 2rem 0;
+    display: flow-root;
+}
+.amount-label {
+    margin: 0.5rem;
+    padding-left: 0.5rem;
+    color: #030000;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+form, select, button, input {
+    width: 100%;
+    height: 1.7rem;
+    border: none;
+    outline: none;
+    border-radius: 0.5rem;
+
+}
+form input {
+    border: 1px solid #0e0e0e00;
+    background: linear-gradient(135deg, #f9f6f8, #ea9bdd, #eef4f8);
+    font-size: 1rem;
+    font-weight: 400;
+    padding-left: 0.5rem;
+}
+
+.dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+}
+.dropdown i {
+    font-size: 1.5rem;
+    margin-top: 1rem;   
+
+}
+
+.from-label {
+    margin: 0.2rem;
+    padding-left: 0.5rem;
+    color: #030000;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+.to-label{
+    margin: 0.2rem;
+    padding-left: 0.5rem;
+    color: #030000;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+
+}
+
+.select-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6 rem;
+    background: linear-gradient(135deg, #f9f6f8, #ea9bdd, #eef4f8);
+    border-radius: 0.5rem;
+    border: 1px solid #0e0e0e00;
+}
+.select-container img{
+    width: 40px;
+    height: 40px;
+    margin-right: 0.5rem;
+    padding: 0.3rem;
+}
+
+.select-container select{
+    width:auto;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 1rem;
+    font-weight: 200;
+    cursor: pointer;
+}
+
+.msg {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: hsl(292, 85%, 21%);
+}
+
+form button {
+    height: 2rem;
+    margin-top: 2rem;
+    padding: 0.5rem;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #f276c8, #ea9bdd, #90cdf6);
+    border-radius: 0.5rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.exchange-icon {
+    margin-top: 1rem;
+    color:rgb(1, 2, 1)
+
+}

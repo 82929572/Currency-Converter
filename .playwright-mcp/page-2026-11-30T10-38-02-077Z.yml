@@ -1,0 +1,5 @@
+- generic [active] [ref=e1]:
+  - heading "Hi! I am Chandan." [level=1] [ref=e2]
+  - heading "Welcome to my Portfolio!" [level=2] [ref=e3]
+  - button "Click me!" [ref=e4] [cursor=pointer]
+  - paragraph

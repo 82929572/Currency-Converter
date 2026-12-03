@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2 class="title-label">Currency Converter</h2>
+        <form>
+            <div class="amount">
+                <p class="amount-label">Enter Amount</p>
+                <input value = "" type="BigInt" id="amount" placeholder="Enter amount">
+            </div>
+            <div class="dropdown">
+            <div class="from">
+                <p class="from-label">From</p>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/US/shiny/64.png">
+                    <select name  = "From">
+                        <option value="USD" selected>USD</option>
+                    </select>
+                </div>
+            </div> 
+                <svg class="exchange-icon" aria-label="Exchange currencies" role="img" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 7h14m0 0-4-4m4 4-4 4M17 17H3m0 0 4 4m-4-4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            <div class="to">
+                <p class="to-label">To</p>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/IN/shiny/64.png">
+                    <select name  = "To">
+                        <option value="INR" selected>INR</option>
+                    </select>
+                </div>
+            </div>
+            </div>
+            <div class="msg"> 1 USD = 93.08 INR</div>
+            <button type="submit">Get Exchange Rate</button>
+        </form>
+    </div>
+    <script src="code.js"></script>
+    <script src="app.js"></script>
+</body>
+</html> 
