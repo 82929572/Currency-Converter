@@ -1,5 +1,0 @@
-- generic [ref=f3e1]:
-  - heading "Hi! I am Chandan." [level=1] [ref=f3e2]
-  - heading "Welcome to my Portfolio!" [level=2] [ref=f3e3]
-  - button "Click me!" [active] [ref=f3e4] [cursor=pointer]
-  - paragraph [ref=f3e5]: Thank you for connecting with me!

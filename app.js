@@ -34,13 +34,13 @@ form.addEventListener("submit", async (event) => {
     let amountValue = Number(amountInput.value);
     if (amountInput.value === "" || amountValue < 1) {
         amountValue = 0;
-        amountInput.value = "0";
+        // amountInput.value = "0";
     }
 
     const fromCode = fromCurr.value.toLowerCase();
     const toCode = toCurr.value.toLowerCase();
     const url = `${BASE_URL}/${fromCode}.json`;
-    msg.textContent = "Loading exchange rate...";
+    //msg.textContent = "Loading exchange rate...";
 
     try {
         const response = await fetch(url);
@@ -62,3 +62,21 @@ form.addEventListener("submit", async (event) => {
 });
 
 dropdowns.forEach(updateFlag);
+
+//debouncing on Amount Input
+function debounce(callback, delay) {
+    let timer;
+
+    return(...args) => {
+        clearTimeout(timer);
+        timer = setTimeout(()=> callback(...args), delay);  
+
+    };
+    
+}
+
+const debouncedConvert = debounce(() => form.requestSubmit(), 600);
+
+amountInput.addEventListener("input", debouncedConvert);
+fromCurr.addEventListener("change", debouncedConvert);
+toCurr.addEventListener("change", debouncedConvert);
