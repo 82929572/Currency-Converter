@@ -116,13 +116,17 @@ form input {
 }
 
 .msg {
+    display: block;
+    box-sizing: border-box;
     margin-top: 4rem;
     text-align: center;
     font-size: 1.2rem;
     font-weight: 600;
     border-radius: 0.5rem;
     color: rgb(0, 191, 255);
-    
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
 }
 
 form button {

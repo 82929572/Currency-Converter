@@ -18,6 +18,7 @@ for (const select of dropdowns) {
             newOption.selected = true;
         }
         select.append(newOption);
+        
     }
 
     select.addEventListener("change", (event) => updateFlag(event.target));
@@ -55,6 +56,7 @@ form.addEventListener("submit", async (event) => {
         }
 
         msg.textContent = `${amountValue} ${fromCode.toUpperCase()} = ${(amountValue * rate).toFixed(2)} ${toCode.toUpperCase()}`;
+        msg.scrollLeft = msg.scrollWidth;
     } catch (error) {
         msg.textContent = "Unable to fetch the exchange rate. Please try again.";
         console.error("Exchange-rate lookup failed:", error);
